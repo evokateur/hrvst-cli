@@ -3,6 +3,7 @@
 import chalk from "chalk";
 import yargs, { Arguments, CommandModule } from "yargs";
 import { hideBin } from "yargs/helpers";
+import pkg from "../package.json" with { type: "json" };
 import { getAliasNamesSync } from "./utils/config";
 import { failHandler } from "./utils/error";
 import updateNotifier from "./utils/update-notifier";
@@ -59,6 +60,7 @@ yargs(hideBin(process.argv))
       }
     },
   )
+  .version(pkg.version)
   .help()
   .epilogue(
     chalk.gray(

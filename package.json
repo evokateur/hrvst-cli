@@ -1,6 +1,6 @@
 {
   "name": "hrvst-cli",
-  "version": "3.1.0-evokateur",
+  "version": "3.1.1-evokateur",
   "description": "CLI for Harvest (evokateur fork)",
   "author": {
     "name": "Kishan Gajera",
